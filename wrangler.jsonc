@@ -1,0 +1,35 @@
+{
+  "name": "workers-playground-wild-glade-64de",
+  "main": "src/index.js",
+  "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2026-01-12",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "db",
+      "database_id": "84414dff-8b81-4f70-8eb2-203b09aa0fab"
+    },
+    {
+      "binding": "MY_BINDING",
+      "database_id": "84414dff-8b81-4f70-8eb2-203b09aa0fab"
+    }
+  ]
+}
